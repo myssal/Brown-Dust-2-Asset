@@ -5,15 +5,27 @@ Bottom
 bounds:1620,282,140,104
 rotate:270
 Eyebrow_1
-bounds:569,414,23,8
+bounds:2022,414,23,8
 Eyebrow_1_difficulty
-bounds:49,409,22,13
+bounds:1395,409,22,13
 Eyebrow_2
-bounds:1940,408,26,14
+bounds:40,408,26,14
 Eyebrow_2_difficulty
 bounds:827,414,29,8
+Eyebrow_L_Surprise
+bounds:2,415,31,7
+Eyebrow_L_Upset
+bounds:1995,224,31,24
+Eyebrow_R_Surprise
+bounds:768,410,18,12
+Eyebrow_R_Upset
+bounds:1337,412,21,10
+offsets:1,0,22,10
+Flushing_A_1
+bounds:1787,113,91,43
+offsets:5,17,112,152
 Hand(L)_1
-bounds:1744,403,28,19
+bounds:1610,403,28,19
 Hand(L)_2
 bounds:1165,69,44,78
 Hand(L)_3
@@ -23,23 +35,26 @@ bounds:647,356,17,28
 Hand(L)_5
 bounds:922,100,64,78
 Hand(L)_6
-bounds:763,87,57,95
+bounds:185,62,57,95
 Hand(L)_7
 bounds:782,374,58,48
 Hand(R)_1
-bounds:233,397,25,37
-rotate:90
+bounds:543,239,25,37
 Hand(R)_2
 bounds:1134,391,21,31
 Hand(R)_3
-bounds:543,239,27,41
-rotate:180
+bounds:637,233,27,41
 Hand(R)_4
 bounds:627,274,31,38
 Hand(R)_5
 bounds:1540,109,148,155
 Hand(R)_6
-bounds:1803,106,60,62
+bounds:761,97,60,62
+Mouth_Surprise
+bounds:162,407,16,15
+offsets:7,0,28,19
+Mouth_Upset
+bounds:795,354,28,19
 Side hair_1
 bounds:1737,95,71,101
 Side hair_4
@@ -76,7 +91,7 @@ bounds:2,16,207,406
 bag
 bounds:1915,108,58,66
 belt back
-bounds:2028,258,18,23
+bounds:1500,249,18,23
 belt masking
 bounds:308,80,70,124
 breast_1
@@ -85,8 +100,7 @@ breast_2
 bounds:1347,164,77,98
 rotate:270
 closed eyes_1
-bounds:1056,251,29,31
-rotate:180
+bounds:1056,247,29,31
 closed eyes_2
 bounds:1453,239,40,29
 ear_1_1
@@ -100,46 +114,44 @@ offsets:0,1,46,102
 ear_2
 bounds:1543,98,58,80
 eye_1
-bounds:2030,334,16,20
+bounds:270,402,16,20
 eye_2
 bounds:397,256,17,21
 eye_3
 bounds:637,386,28,36
 eye_3_difficulty
-bounds:15,393,29,32
-rotate:90
+bounds:2017,247,29,32
 eye_4
-bounds:228,96,40,41
+bounds:1879,92,40,41
 eye_4_difficulty
-bounds:820,95,35,37
+bounds:377,95,35,37
 rotate:90
 eyes line_1_difficulty
-bounds:635,256,25,20
+bounds:194,355,25,20
 eyes line_2_difficulty
-bounds:1476,403,37,19
+bounds:335,403,37,19
 eyes line_normal_1
-bounds:339,403,39,19
+bounds:229,403,39,19
 eyes line_normal_2
-bounds:194,355,27,20
+bounds:1748,402,27,20
 face_nomal
 bounds:1506,270,112,152
 rotate:180
 hair_1
-bounds:1518,75,67,33
+bounds:1281,81,67,33
 hair_10
 bounds:539,89,47,111
 hair_11
 bounds:1501,261,30,54
 hair_13
-bounds:1602,79,81,49
+bounds:225,88,81,49
 hair_14
-bounds:1946,82,61,30
+bounds:230,78,61,30
 hair_15
 bounds:1145,305,23,72
 offsets:0,0,24,72
 hair_2
-bounds:795,336,38,21
-rotate:90
+bounds:2,392,38,21
 hair_3
 bounds:1292,350,57,72
 hair_4
@@ -158,19 +170,19 @@ bounds:1390,188,155,109
 hat_back
 bounds:1580,205,129,80
 key belt
-bounds:1291,55,97,56
+bounds:1767,57,97,56
 key_1
-bounds:1717,72,24,68
+bounds:1521,67,24,68
 key_1_back
-bounds:2,400,11,22
+bounds:577,400,11,22
 key_2
-bounds:1779,79,22,65
+bounds:774,166,22,65
 key_2_back
-bounds:272,402,13,20
+bounds:932,402,13,20
 key_3
 bounds:1711,210,25,67
 key_3_back
-bounds:1502,253,15,21
+bounds:2031,334,15,21
 keyring
 bounds:1880,177,37,43
 rotate:90
@@ -187,9 +199,9 @@ leg(R)_3
 bounds:381,103,179,319
 rotate:180
 mouth_difficulty
-bounds:1880,308,23,11
+bounds:1938,411,23,11
 mouth_nomal
-bounds:1612,403,28,19
+bounds:1481,403,28,19
 mouth_smile
 bounds:489,409,26,13
 neck masking
@@ -198,20 +210,19 @@ pants_1
 bounds:1144,212,210,191
 rotate:90
 pants_2
-bounds:1858,73,88,60
+bounds:1603,63,88,60
 pants_3
 bounds:1956,147,82,75
 pocket_1
-bounds:176,86,50,64
+bounds:1975,81,50,64
 pocket_2
-bounds:1975,95,56,63
-rotate:90
+bounds:1687,79,56,63
 small bag_1
-bounds:376,99,45,33
+bounds:818,101,45,33
 small bag_2
 bounds:178,376,53,46
 sweat_difficulty
-bounds:165,411,8,11
+bounds:374,411,8,11
 tail_1
 bounds:211,138,185,284
 offsets:0,0,185,285
